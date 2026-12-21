@@ -6,7 +6,7 @@ abstract: "A production-grade, horizontally-scalable search and Retrieval-Augmen
 authors:
   - family-names: "Bhattacharya"
     given-names: "Ayushman"
-    email: "ayushman@myceli.ai"
+    email: "ayushman.elixpo@gmail.com"
     affiliation: "Pollinations.ai"
   - family-names: "Gazi"
     given-names: "Nihal"
@@ -16,7 +16,7 @@ authors:
 contact:
   - family-names: "Bhattacharya"
     given-names: "Ayushman"
-    email: "ayushman@myceli.ai"
+    email: "ayushman.elixpo@gmail.com"
 
 date-released: 2026-08-12
 identifiers:
@@ -60,7 +60,7 @@ preferred-citation:
   authors:
     - family-names: "Bhattacharya"
       given-names: "Ayushman"
-      email: "ayushman@myceli.ai"
+      email: "ayushman.elixpo@gmail.com"
       affiliation: "Pollinations.ai"
     - family-names: "Gazi"
       given-names: "Nihal"

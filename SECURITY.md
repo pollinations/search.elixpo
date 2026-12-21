@@ -10,7 +10,7 @@ If you've found a security issue in our code, APIs, or infrastructure, please he
 
 1. **Reach out privately.**
    Please **don't** open a public GitHub issue, discussion, or PR describing the vulnerability. Instead:
-   - Email us at [ayushman@myceli.ai](mailto:ayushman@myceli.ai)
+   - Email us at [ayushman@pollinations.ai](mailto:ayushman@pollinations.ai)
    - Use GitHub's [private vulnerability reporting](https://github.com/pollinations/search.elixpo/security/advisories/new) on the repo
 
 2. **What to include.**
@@ -90,7 +90,7 @@ Every report, every patch, every heads-up makes search.elixpo safer for everyone
 
 ---
 
-**For urgent or sensitive issues:** always use private contact ([ayushman@myceli.ai](mailto:ayushman@myceli.ai) or GitHub's private vulnerability reporting). Public posts may be missed.
+**For urgent or sensitive issues:** always use private contact ([ayushman@pollinations.ai](mailto:ayushman@pollinations.ai) or GitHub's private vulnerability reporting). Public posts may be missed.
 
 ---
 
